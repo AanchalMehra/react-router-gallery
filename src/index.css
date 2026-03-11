@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* 1. This is the global fix for 'width' issues. 
+      It ensures padding doesn't push elements out of the screen. */
+*, ::before, ::after {
+    box-sizing: border-box !important;
+}
+
+/* 2. Lock the window width */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+
+}
+
+#root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
